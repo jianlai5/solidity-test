@@ -26,8 +26,8 @@ contract TypeTest{
     uint256 public _balance = _address2.balance;
 
     //定长数组
-    byte32 public _byte32 = "hello world";
-    byte public _byte1 = _byte32[0];
+    bytes32 public _byte32 = "hello world";
+    bytes1 public _byte1 = _byte32[0];
 
     // 创建enum变量 action
     ActionSet action = ActionSet.Sell;
